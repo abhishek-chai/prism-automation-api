@@ -1,0 +1,151 @@
+{
+  "info": {
+    "_postman_id": "2a329350-34af-43e5-a6e5-fa02dd897789",
+    "name": "Browser Automation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30792494"
+  },
+  "item": [
+    {
+      "name": "Rakuten Browser Lambda",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "vV4I1Eqs44pqqjZ26GRxX4UTA0exTK",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "recon_automation_devuser_2026",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"loginUrl\": \"https://billpay.rakuten.co.jp/login\",\n  \"companyId\": \"3000206573\",\n  \"password\": \"Tpfflaortm1224\",\n  \"merchantId\": \"608\",\n  \"brandId\": \"Dalba\",\n  \"eventDate\": \"20260129\",\n  \"actions\": [\n    {\n      \"action\": \"DOWNLOAD_SETTLEMENTS_DETAILS\",\n      \"fileType\": \"xlsx\"\n    }\n  ],\n  \"portOneKey\": \"GsxtQHfYvOcGbgAC\",\n  \"environment\": \"live\",\n  \"reconApiUsername\": \"internal_portone_opsuser_dev_2021\",\n  \"reconApiPassword\": \"Kx9#mP2@nQ5&wR3!tY7*uI4%oE6^aZ1\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://rljqmvbubh.execute-api.ap-southeast-1.amazonaws.com/rakuten/browser-automation",
+          "protocol": "https",
+          "host": [
+            "rljqmvbubh",
+            "execute-api",
+            "ap-southeast-1",
+            "amazonaws",
+            "com"
+          ],
+          "path": [
+            "rakuten",
+            "browser-automation"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Amazon QA Lambda",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "vV4I1Eqs44pqqjZ26GRxX4UTA0exTK",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "recon_automation_devuser_2026",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"reportFileLink\": \"https://prod-simetrik-chaiport-recon-sync-bucket.s3.ap-southeast-1.amazonaws.com/AprAmazonReport/2556/AMAZON_MEDICUBEUK_UK_custom_01-Jan_31-Jan_1770342008.xlsx\",\n    \"merchantId\": 4512,\n    \"brandId\": \"dbalba\",\n    \"marketPlaceKey\": \"Amazon\",\n    \"eventDate\": \"2025-02-11\",\n    \"settlementStartDate\": \"2025-01-01\",\n    \"settlementEndDate\": \"2025-01-31\",\n    \"reportFormat\": \"pdf\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://386yga345b.execute-api.ap-southeast-1.amazonaws.com/recon/amazon-qa",
+          "protocol": "https",
+          "host": [
+            "386yga345b",
+            "execute-api",
+            "ap-southeast-1",
+            "amazonaws",
+            "com"
+          ],
+          "path": [
+            "recon",
+            "amazon-qa"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Shopee QA Lambda",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "vV4I1Eqs44pqqjZ26GRxX4UTA0exTK",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "recon_automation_devuser_2026",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"reportFileLink\": \"https://prod-simetrik-chaiport-recon-sync-bucket.s3.ap-southeast-1.amazonaws.com/ShopeeReport/2777/TIRTIR_VN_Custom_payout_date_15-Jan_31-Jan_1770808745.xlsx\",\n    \"incomeFileLinks\": [\n        \"https://prod-simetrik-chaiport-recon-sync-bucket.s3.ap-southeast-1.amazonaws.com/UPLOAD/income-file-1.xlsx\"\n    ],\n    \"merchantId\": 2777,\n    \"brandId\": \"tirtirofficialar\",\n    \"marketPlaceKey\": \"Shopee\",\n    \"dataType\": \"Payout_Completed_Date\",\n    \"eventDate\": \"2025-01-01\",\n    \"settlementStartDate\": \"2026-01-15\",\n    \"settlementEndDate\": \"2026-01-28\",\n    \"reportFormat\": \"pdf\",\n    \"metadata\": {}\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://ge3ric9snc.execute-api.ap-southeast-1.amazonaws.com/recon/shopee-qa",
+          "protocol": "https",
+          "host": [
+            "ge3ric9snc",
+            "execute-api",
+            "ap-southeast-1",
+            "amazonaws",
+            "com"
+          ],
+          "path": [
+            "recon",
+            "shopee-qa"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
